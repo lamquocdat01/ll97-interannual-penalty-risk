@@ -1,0 +1,73 @@
+year,role,column
+2015,bbl,"NYC Borough, Block and Lot (BBL)"
+2015,pid,
+2015,ptype,Primary Property Type - Self Selected
+2015,use1,Largest Property Use Type
+2015,use1_gfa,Largest Property Use Type - Gross Floor Area (ft²)
+2015,use2,2nd Largest Property Use Type
+2015,use2_gfa,2nd Largest Property Use - Gross Floor Area (ft²)
+2015,use3,3rd Largest Property Use Type
+2015,use3_gfa,3rd Largest Property Use Type - Gross Floor Area (ft²)
+2015,gfa,Property GFA - Self-reported (ft²)
+2015,elec_kwh,
+2015,elec_kbtu,Electricity Use - Grid Purchase (kBtu)
+2015,gas,Natural Gas Use (kBtu)
+2015,steam,District Steam Use (kBtu)
+2015,oil2,Fuel Oil #2 Use (kBtu)
+2015,oil4,Fuel Oil #4 Use (kBtu)
+2015,oil1,Fuel Oil #1 Use (kBtu)
+2015,diesel,Diesel #2 Use (kBtu)
+2015,propane,
+2015,oil56,Fuel Oil #5 & 6 Use (kBtu)
+2015,dhw,District Hot Water Use (kBtu)
+2015,dcw,District Chilled Water Use (kBtu)
+2015,site_eui,Site EUI (kBtu/ft²)
+2015,coreported,Co-reported BBL Status
+2016,bbl,BBL - 10 digits
+2016,pid,Property Id
+2016,ptype,Primary Property Type - Self Selected
+2016,use1,Largest Property Use Type
+2016,use1_gfa,Largest Property Use Type - Gross Floor Area (ft²)
+2016,use2,2nd Largest Property Use Type
+2016,use2_gfa,2nd Largest Property Use - Gross Floor Area (ft²)
+2016,use3,3rd Largest Property Use Type
+2016,use3_gfa,3rd Largest Property Use Type - Gross Floor Area (ft²)
+2016,gfa,Property GFA - Self-Reported (ft²)
+2016,elec_kwh,
+2016,elec_kbtu,Electricity Use - Grid Purchase (kBtu)
+2016,gas,Natural Gas Use (kBtu)
+2016,steam,District Steam Use (kBtu)
+2016,oil2,Fuel Oil #2 Use (kBtu)
+2016,oil4,Fuel Oil #4 Use (kBtu)
+2016,oil1,Fuel Oil #1 Use (kBtu)
+2016,diesel,Diesel #2 Use (kBtu)
+2016,propane,
+2016,oil56,Fuel Oil #5 & 6 Use (kBtu)
+2016,dhw,
+2016,dcw,
+2016,site_eui,Site EUI (kBtu/ft²)
+2016,coreported,
+2017,bbl,BBL - 10 digits
+2017,pid,Property Id
+2017,ptype,Primary Property Type - Self Selected
+2017,use1,Largest Property Use Type
+2017,use1_gfa,Largest Property Use Type - Gross Floor Area (ft²)
+2017,use2,2nd Largest Property Use Type
+2017,use2_gfa,2nd Largest Property Use - Gross Floor Area (ft²)
+2017,use3,3rd Largest Property Use Type
+2017,use3_gfa,3rd Largest Property Use Type - Gross Floor Area (ft²)
+2017,gfa,Self-Reported Gross Floor Area (ft²)
+2017,elec_kwh,Electricity Use - Grid Purchase (kWh)
+2017,elec_kbtu,Electricity Use - Grid Purchase (kBtu)
+2017,gas,Natural Gas Use (kBtu)
+2017,steam,District Steam Use (kBtu)
+2017,oil2,Fuel Oil #2 Use (kBtu)
+2017,oil4,Fuel Oil #4 Use (kBtu)
+2017,oil1,Fuel Oil #1 Use (kBtu)
+2017,diesel,Diesel #2 Use (kBtu)
+2017,propane,Propane Use (kBtu)
+2017,oil56,Fuel Oil #5 & 6 Use (kBtu)
+2017,dhw,District Hot Water Use (kBtu)
+2017,dcw,District Chilled Water Use (kBtu)
+2017,site_eui,Site EUI (kBtu/ft²)
+2017,coreported,

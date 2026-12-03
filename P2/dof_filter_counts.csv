@@ -1,0 +1,26 @@
+# Dự phòng DOF toà thành phố (prereg P2 mục 10). Quần thể khác tập chính; I = GHG intensity ESPM do file báo; ngưỡng L_hyp là GIẢ ĐỊNH, không phải giới hạn LL97.
+khúc,bước,n_bbl
+2017–19 (chính),thô: BBL có ở năm đầu,2063
+2017–19 (chính),2. bỏ BBL trùng (năm đầu),1919
+2017–19 (chính),1. có mặt đủ năm (sau bỏ trùng mọi năm),1742
+2017–19 (chính),3*. cùng Agency,1709
+2017–19 (chính),"7a. GHG > 0, Source EUI > 0",1703
+2017–19 (chính),"7b. Source EUI trong [p1, p99] theo (nhóm, năm)",1630
+2023–25 (chính),thô: BBL có ở năm đầu,2269
+2023–25 (chính),2. bỏ BBL trùng (năm đầu),1558
+2023–25 (chính),1. có mặt đủ năm (sau bỏ trùng mọi năm),1256
+2023–25 (chính),3*. cùng Agency,1242
+2023–25 (chính),"7a. GHG > 0, Source EUI > 0",1220
+2023–25 (chính),"7b. Source EUI trong [p1, p99] theo (nhóm, năm)",1167
+"2022–25 (độ nhạy, T = 4)",thô: BBL có ở năm đầu,2346
+"2022–25 (độ nhạy, T = 4)",2. bỏ BBL trùng (năm đầu),1860
+"2022–25 (độ nhạy, T = 4)",1. có mặt đủ năm (sau bỏ trùng mọi năm),1215
+"2022–25 (độ nhạy, T = 4)",3*. cùng Agency,1195
+"2022–25 (độ nhạy, T = 4)","7a. GHG > 0, Source EUI > 0",1093
+"2022–25 (độ nhạy, T = 4)","7b. Source EUI trong [p1, p99] theo (nhóm, năm)",1031
+2017–21 (thăm dò T ≥ 4),thô: BBL có ở năm đầu,2063
+2017–21 (thăm dò T ≥ 4),2. bỏ BBL trùng (năm đầu),1919
+2017–21 (thăm dò T ≥ 4),1. có mặt đủ năm (sau bỏ trùng mọi năm),1343
+2017–21 (thăm dò T ≥ 4),3*. cùng Agency,1291
+2017–21 (thăm dò T ≥ 4),"7a. GHG > 0, Source EUI > 0",1280
+2017–21 (thăm dò T ≥ 4),"7b. Source EUI trong [p1, p99] theo (nhóm, năm)",1199

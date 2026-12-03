@@ -1,0 +1,9 @@
+bước,n_bbl
+1 có mặt đủ năm,10440
+2 bỏ nhóm BBL trùng trong năm,7052
+3 cùng loại toà chính,6864
+4 GFA lệch ≤ 5%,6339
+5 bỏ nhiên liệu chưa có hệ số,6101
+6 cùng tập nhiên liệu,4571
+"7 tiêu thụ > 0, Site EUI trong [p1, p99]",4433
+8 có giới hạn ESPM,4398

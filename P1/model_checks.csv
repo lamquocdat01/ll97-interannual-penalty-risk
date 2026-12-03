@@ -1,0 +1,60 @@
+# THĂM DÒ trên tập ĐÃ NHÌN (NYC LL84 CY2015–2017, panel S0). Không phải kết quả của bài; chỉ để thiết kế P2.
+check,period,value,n
+"(a) tương quan log r_a, log r_b (Pearson)",2024–29,-0.2460881512933023,
+"(a) tương quan log r_a, log r_b (Spearman)",2024–29,-0.20797952826711052,
+"(a) hệ số dốc log r theo log(I/L), cặp 2015→2016",2024–29,-0.2045720753500858,
+"(a) trung vị log r theo bin I/L <0,8, cặp 2015→2016",2024–29,0.012909018627219479,2548.0
+"(a) trung vị log r theo bin I/L 0,8–1,0, cặp 2015→2016",2024–29,-0.010337418895869012,1039.0
+"(a) trung vị log r theo bin I/L 1,0–1,2, cặp 2015→2016",2024–29,-0.034657626863765,486.0
+"(a) trung vị log r theo bin I/L ≥1,2, cặp 2015→2016",2024–29,-0.0358707111829039,325.0
+"(a) hệ số dốc log r theo log(I/L), cặp 2016→2017",2024–29,-0.19756923857384376,
+"(a) trung vị log r theo bin I/L <0,8, cặp 2016→2017",2024–29,0.012445371632346498,2685.0
+"(a) trung vị log r theo bin I/L 0,8–1,0, cặp 2016→2017",2024–29,-0.01622751856297339,1021.0
+"(a) trung vị log r theo bin I/L 1,0–1,2, cặp 2016→2017",2024–29,-0.019872523665407846,413.0
+"(a) trung vị log r theo bin I/L ≥1,2, cặp 2016→2017",2024–29,-0.0403184618243944,279.0
+(b) σ bền theo loại: Multifamily Housing,2024–29,0.08224304078443648,3421.0
+(b) σ bền theo loại: Office,2024–29,0.07947101117711801,564.0
+(b) σ bền theo loại: Khác,2024–29,0.11280458068584177,230.0
+(b) σ bền theo loại: Hotel,2024–29,0.07559915588616051,76.0
+(b) σ bền theo loại: Non-Refrigerated Warehouse,2024–29,0.1922477266258189,62.0
+(b) σ bền theo loại: Senior Care Community,2024–29,0.07660222893015947,45.0
+(b) σ bền theo quy mô GFA (tam phân vị): nhỏ,2024–29,0.09318070159659374,1466.0
+(b) σ bền theo quy mô GFA (tam phân vị): vừa,2024–29,0.08643612566288143,1466.0
+(b) σ bền theo quy mô GFA (tam phân vị): lớn,2024–29,0.07326843349445955,1466.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: gas,2024–29,0.08240454258117923,2333.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: điện,2024–29,0.07681547323715407,1283.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: steam,2024–29,0.0663443903332283,119.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: dầu,2024–29,0.10932704884991026,663.0
+(b) Fligner–Killeen đồng nhất phương sai theo loại toà: p,2024–29,2.0409330303259095e-20,
+(c) KS hai cặp năm: D,2024–29,0.02705775352432924,
+(c) KS hai cặp năm: p,2024–29,0.0799130722549722,
+(c) σ bền cặp 2015→16 / 2016→17,2024–29,1.1163212261098538,
+"(a) tương quan log r_a, log r_b (Pearson)",2030–34,-0.2557145387060256,
+"(a) tương quan log r_a, log r_b (Spearman)",2030–34,-0.21822916437303902,
+"(a) hệ số dốc log r theo log(I/L), cặp 2015→2016",2030–34,-0.22802060330222773,
+"(a) trung vị log r theo bin I/L <0,8, cặp 2015→2016",2030–34,0.07569003595773985,410.0
+"(a) trung vị log r theo bin I/L 0,8–1,0, cặp 2015→2016",2030–34,0.022672471646943408,466.0
+"(a) trung vị log r theo bin I/L 1,0–1,2, cặp 2015→2016",2030–34,0.010360462676412023,848.0
+"(a) trung vị log r theo bin I/L ≥1,2, cặp 2015→2016",2030–34,-0.015037414251947889,2674.0
+"(a) hệ số dốc log r theo log(I/L), cặp 2016→2017",2030–34,-0.21752187974883602,
+"(a) trung vị log r theo bin I/L <0,8, cặp 2016→2017",2030–34,0.03654786026581591,385.0
+"(a) trung vị log r theo bin I/L 0,8–1,0, cặp 2016→2017",2030–34,0.02474454873017361,549.0
+"(a) trung vị log r theo bin I/L 1,0–1,2, cặp 2016→2017",2030–34,0.010094831210890188,910.0
+"(a) trung vị log r theo bin I/L ≥1,2, cặp 2016→2017",2030–34,-0.014854984839862261,2554.0
+(b) σ bền theo loại: Multifamily Housing,2030–34,0.089998130935566,3421.0
+(b) σ bền theo loại: Office,2030–34,0.09399560202199216,564.0
+(b) σ bền theo loại: Khác,2030–34,0.11999007938164181,230.0
+(b) σ bền theo loại: Hotel,2030–34,0.07959693807998307,76.0
+(b) σ bền theo loại: Non-Refrigerated Warehouse,2030–34,0.21042443801105687,62.0
+(b) σ bền theo loại: Senior Care Community,2030–34,0.07995549161140725,45.0
+(b) σ bền theo quy mô GFA (tam phân vị): nhỏ,2030–34,0.10050206110595766,1466.0
+(b) σ bền theo quy mô GFA (tam phân vị): vừa,2030–34,0.0967806097471879,1466.0
+(b) σ bền theo quy mô GFA (tam phân vị): lớn,2030–34,0.08221096962269114,1466.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: gas,2030–34,0.08905681186160279,2714.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: điện,2030–34,0.08356828423877335,692.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: steam,2030–34,0.0684499895568971,217.0
+(b) σ bền theo nhiên liệu chiếm ưu thế: dầu,2030–34,0.12410361150644066,775.0
+(b) Fligner–Killeen đồng nhất phương sai theo loại toà: p,2030–34,5.30354862375938e-18,
+(c) KS hai cặp năm: D,2030–34,0.027285129604365622,
+(c) KS hai cặp năm: p,2030–34,0.0756864334619088,
+(c) σ bền cặp 2015→16 / 2016→17,2030–34,1.1178815757220397,

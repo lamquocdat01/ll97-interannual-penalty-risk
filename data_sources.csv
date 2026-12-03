@@ -1,0 +1,16 @@
+local_path,url,sha256_at_download
+_data/N09/raw/nyc_benchmarking_disclosure_2017_consumption_data.xlsx,https://www.nyc.gov/html/gbee/downloads/excel/nyc_benchmarking_disclosure_2017_consumption_data.xlsx,b7037e1419b05056c0e9d843247b923af3bb5372cdd554291fc9884eff0a9265
+_data/N09/raw/nyc_benchmarking_disclosure_data_reported_in_2017.xlsb,https://www.nyc.gov/html/gbee/downloads/misc/nyc_benchmarking_disclosure_data_reported_in_2017.xlsb,2a821932fc98fc40a9f0a2190f3391e3aea2e30d21f4147dba8873379884838e
+_data/N09/raw/nyc_benchmarking_disclosure_data_reported_in_2016.xlsx,https://www.nyc.gov/html/gbee/downloads/excel/nyc_benchmarking_disclosure_data_reported_in_2016.xlsx,dedb75d540377aeeb292dcd60f3d670afe7a2da9478d1e18f162df7482a20504
+_data/N09/raw/2015_nyc_cy2014__ll84_disclosure_data.xlsx,https://www.nyc.gov/html/gbee/downloads/excel/2015_nyc_cy2014__ll84_disclosure_data.xlsx,828e7b7f93ef5ba81d6bed507adb14a0aac89ad028159b01216c3edc3c577f7f
+_data/N09/raw/cbl_cy25.xlsx,https://www.nyc.gov/assets/buildings/excel/cbl_cy25.xlsx,aa975f6be7d9e13647be2e7090eb677c294cb28443397cc144dcd1de430869ca
+_data/N09/raw/dof/2018-annual-municipal-report.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/19pdf/2018-annual-municipal-report.xlsx,cde4e362204f4be015b7c0bf83b66e33fbb44a555c5c8c2922589386bd3da973
+_data/N09/raw/dof/annual-municipal-report-2019.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/19pdf/annual-municipal-report-2019.xlsx,afe566ca9231a6ec8618d179110d714b01ec25d43be251d4f03d3fc24d1b14e2
+_data/N09/raw/dof/annual-municipal-report-2020.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/20pdf/annual-municipal-report-2020.xlsx,b9b2e7f637c8a719e5fe6949b5c210d4b4324e51adcfa99dc26d31efa961e95d
+_data/N09/raw/dof/annual-municipal-report-2021.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/21pdf/annual-municipal-report-2021.xlsx,d85d4d903fa3c92d9742782fd291fda26fb866bb4a087195fc8d2621374f4743
+_data/N09/raw/dof/2022-annual-LL84-municipal-report.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/22pdf/2022-annual-LL84-municipal-report.xlsx,0b2cad70f790b6afbb50669b5b8941b2aa4a4e3842525ca26c60c3578cfee318
+_data/N09/raw/dof/2023-annual-ll84-municipal-report.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/23pdf/2023-annual-ll84-municipal-report.xlsx,244469a0a6decdf5832339c34dca011d8d88ce3308e57b8835e5ac7db6ee6c06
+_data/N09/raw/dof/2024-annual-ll84-municipal-report.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/24pdf/2024-annual-ll84-municipal-report.xlsx,c5fc4fcc9714a84e028f6745a0ad80a2e8a25e60c58945133cecb297e05176a9
+_data/N09/raw/dof/2025-annual-ll84-municipal-report.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/25pdf/2025-annual-ll84-municipal-report.xlsx,9accf6b50bcb9ca6df311426a03dfd3258abaf9e48f2513b5183eab5c01afd81
+_data/N09/raw/dof/2017_energy_benchmarking_results.xlsx,https://www.nyc.gov/assets/finance/downloads/pdf/benchmarking/2017_energy_benchmarking_results.xlsx,23448484ceda927a8e394cffe157d73986204052716b01bbcc107ea1866d6bd4
+_data/N09/weather/GSOM_USW00094728.csv,https://www.ncei.noaa.gov/data/global-summary-of-the-month/access/USW00094728.csv (dataset doi:10.7289/V5QV3JJ5),a6085c7f8fad84044fe52e36557b4a962e194382bb79da78fa5eaa980ea3fce0

@@ -1,0 +1,9 @@
+step,n_all,n_Multifamily Housing,n_Office,n_Hotel,n_Non-Refrigerated Warehouse,n_Other,n_Self-Storage Facility,n_Residence Hall/Dormitory,n_Senior Care Community,n_Retail Store,n_College/University,n_K-12 School,n_Mixed Use Property,n_Distribution Center
+1_co_mat_du_3_nam_2015_2017,10440,7971.0,1133.0,190.0,145.0,109.0,92.0,83.0,83.0,74.0,69.0,67.0,51.0,
+2_bo_nhom_trung_BBL_trong_nam,7052,5433.0,824.0,115.0,101.0,81.0,40.0,34.0,55.0,49.0,,41.0,38.0,40.0
+3_cung_loai_toa_chinh,6864,5408.0,781.0,111.0,88.0,51.0,34.0,30.0,54.0,43.0,,36.0,27.0,36.0
+4_GFA_lech_<=5%,6339,5012.0,707.0,103.0,80.0,49.0,29.0,28.0,52.0,38.0,,32.0,26.0,33.0
+"4b_bo_toa_dung_nhien_lieu_chua_co_he_so(#5&6,DHW,DCW)",6101,4812.0,677.0,103.0,79.0,48.0,29.0,27.0,52.0,35.0,,32.0,26.0,33.0
+5_cung_tap_nhien_lieu,4571,3514.0,569.0,79.0,64.0,38.0,22.0,24.0,46.0,27.0,,23.0,23.0,28.0
+"6_tieu_thu>0_va_EUI_trong_[p1,p99]",4433,3421.0,564.0,76.0,62.0,36.0,20.0,23.0,45.0,26.0,,23.0,22.0,27.0
+6b_trong_panel_co_gioi_han_ESPM,4398,,,,,,,,,,,,,

@@ -1,0 +1,31 @@
+section,item,n,n_multifamily,n_office
+lộ trình CBL CY2025,CP0,2258,1321.0,543.0
+lộ trình CBL CY2025,CP1,811,809.0,1.0
+lộ trình CBL CY2025,CP2,149,147.0,1.0
+lộ trình CBL CY2025,A321,1128,1121.0,2.0
+lộ trình CBL CY2025,không có,52,23.0,17.0
+tập tiền phạt 2024–29 (CP0),toàn phân phối,2258,1321.0,543.0
+tập tiền phạt 2024–29 (CP0),"lớp lõi (bỏ a,c,e)",2135,1242.0,511.0
+tập tiền phạt 2024–29 (CP0),chỉ nhiên liệu tự tải (điện+gas),1269,846.0,131.0
+tập tiền phạt 2030–34 (CP0+CP1),toàn phân phối,3069,2130.0,544.0
+tập tiền phạt 2030–34 (CP0+CP1),"lớp lõi (bỏ a,c,e)",2892,1997.0,512.0
+tập tiền phạt 2030–34 (CP0+CP1),chỉ nhiên liệu tự tải (điện+gas),1746,1322.0,132.0
+tập riêng E1/E2 (A321+CP2+không có),toàn phân phối,1329,1291.0,20.0
+tập riêng E1/E2 (A321+CP2+không có),"lớp lõi (bỏ a,c,e)",1267,1232.0,19.0
+tập riêng E1/E2 (A321+CP2+không có),chỉ nhiên liệu tự tải (điện+gas),937,919.0,6.0
+toà hỗn hợp,có ≥ 2 loại trong 3 loại lớn nhất (GFA > 0),1584,1112.0,364.0
+toà hỗn hợp,danh sách loại sử dụng > 3 (phần dư gán hệ số loại lớn nhất),261,,
+toà hỗn hợp 2024–29,giới hạn đổi > 2 % so với 'một loại chính',606,411.0,119.0
+toà hỗn hợp 2024–29,giới hạn đổi > 10 %,84,,
+toà hỗn hợp 2024–29,đổi trạng thái 2017 khi dùng L_mix,35,,
+toà hỗn hợp 2024–29,số toà vượt 2017 (L một loại / L_mix),709 / 706,,
+toà hỗn hợp 2024–29,tổng tiền phạt 2017 L_mix / L một loại,0.975,,
+toà hỗn hợp 2030–34,giới hạn đổi > 2 % so với 'một loại chính',840,559.0,194.0
+toà hỗn hợp 2030–34,giới hạn đổi > 10 %,227,,
+toà hỗn hợp 2030–34,đổi trạng thái 2017 khi dùng L_mix,51,,
+toà hỗn hợp 2030–34,số toà vượt 2017 (L một loại / L_mix),3515 / 3526,,
+toà hỗn hợp 2030–34,tổng tiền phạt 2017 L_mix / L một loại,1.0202,,
+nhiên liệu,chỉ điện + gas cả 3 năm (auto_eg),2683,2241.0,138.0
+nhiên liệu,"điện + gas + steam, không dầu/diesel/propane (auto_egs)",3138,2440.0,348.0
+nhiên liệu,có dầu/diesel/propane ít nhất 1 năm,1260,981.0,216.0
+kiểm,tổng panel,4398,3421.0,564.0

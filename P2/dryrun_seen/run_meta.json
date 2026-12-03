@@ -1,0 +1,17 @@
+{
+ "set": "seen",
+ "label": "CHẠY THỬ, TẬP ĐÃ NHÌN, KHÔNG PHẢI KẾT QUẢ XÁC NHẬN",
+ "years": [
+  2015,
+  2016,
+  2017
+ ],
+ "n_panel": 4398,
+ "n_main_gt50k": 4373,
+ "n_core_cp0": 2124,
+ "t_obs_seen": 0.9018709677419355,
+ "t_m0_seen_beta1": 0.8163768058525134,
+ "script_sha256": "6d58a0a4943f2818fef6148d796adbb1fa60d133649be66ee43155fa94da0ccd",
+ "started": "2026-12-03 11:15:35",
+ "finished": "2026-12-03 11:19:38"
+}

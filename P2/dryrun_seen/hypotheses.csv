@@ -1,0 +1,10 @@
+# CHẠY THỬ, TẬP ĐÃ NHÌN, KHÔNG PHẢI KẾT QUẢ XÁC NHẬN | run_h1_h6.py sha256 6d58a0a4943f2818fef6148d796adbb1fa60d133649be66ee43155fa94da0ccd | prereg 962b5b7a…cb052 | 2026-12-03 11:15:35
+H,đại lượng,estimate,lo,hi,n,ngưỡng,kết quả
+H1,"D1 thô, lõi, CP0, 2024–29 (%/cặp)",7.627118644067797,6.732580037664783,8.545197740112995,2124,"≥ 3 và cận dưới > 1,5",(chạy thử) ĐẠT
+H2,D3obs lõi: 2024–29 | 2030–34 (%),6.22 | 2.10,4.01 | 1.60,9.27 | 2.73,2124 | 2879,≥ 3 ở ít nhất một kỳ,(chạy thử) ĐẠT
+H3a,"bias M0 (điểm %), mọi cặp, hai kỳ",-0.30; +0.50; -1.09; -0.27,,,4373,|bias| ≤ 2 ở mọi cặp,(chạy thử) ĐẠT
+H3b,"D3obs (bỏ xu hướng) trong [p05, p95] mô phỏng M0, 2024–29",8.800671602431963,18.645537248177014,34.6593464331144,2246,trong khoảng (kỳ vọng ghi trước: không đạt),(chạy thử) TRƯỢT
+H4,TB 2 năm: giảm D3obs tương đối % | tổng phạt / 1 năm,64.5 | 0.955,52.4 | 0.902,74.7 | 0.998,2124,"≥ 30 % và tổng trong [0,90; 1,10]",(chạy thử) ĐẠT
+H5,"P(vượt năm sau) trong băng, multifamily lõi CP0; t*_obs = 0.902 (kết luận) | t*_M0 = 0.816",4.97 | 3.60,,,161 | 111 (băng ±0.05 | ±0.03),≤ 10 đạt; 10–15 một phần; > 15 trượt,(chạy thử) ĐẠT (M0: ĐẠT)
+H6,"P(đạt năm sau | đang vượt), thô, lõi, CP0, 2024–29 (%)",26.676176890156917,23.291160943785517,30.202499090504865,2124,≥ 15 và cận dưới > 10,(chạy thử) ĐẠT
+(kèm H6),"P(vượt năm sau | đang đạt), thô, lõi, CP0, 2024–29 (%)",3.862418945587821,3.2430191229711975,4.513873475455305,2124,báo kèm,(chạy thử) —

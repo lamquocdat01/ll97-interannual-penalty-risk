@@ -1,0 +1,11 @@
+# THĂM DÒ trên tập ĐÃ NHÌN (NYC LL84 CY2015–2017, panel S0). Không phải kết quả của bài; chỉ để thiết kế P2. Chạy thử T = 3, chỉ để kiểm mã.
+class,n,pct_of_extreme
+a,131,10.03062787136294
+b,373,28.56049004594181
+c,105,8.039816232771823
+d,26,1.9908116385911179
+e,3,0.22970903522205208
+f,668,51.14854517611026
+tổng ca cực trị,1306,29.695316052751252
+f chỉ vì cặp cuối chưa phân,438,
+đối chiếu P0: số ca cực trị,1306,

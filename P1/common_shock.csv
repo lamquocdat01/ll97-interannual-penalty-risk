@@ -1,0 +1,76 @@
+# THĂM DÒ trên tập ĐÃ NHÌN (NYC LL84 CY2015–2017, panel S0). Không phải kết quả của bài; chỉ để thiết kế P2.
+section,item,value,note
+thời tiết,HDD 2015 (năm lịch),2506.1,
+thời tiết,CDD 2015 (năm lịch),855.3,
+thời tiết,HDD 2016 (năm lịch),2388.9,
+thời tiết,CDD 2016 (năm lịch),809.3,
+thời tiết,HDD 2017 (năm lịch),2418.7,
+thời tiết,CDD 2017 (năm lịch),680.5,
+thời tiết,HDD TB 1996–2025,2506.2266666666665,
+thời tiết,sd log HDD 1996–2025,0.0807321211462698,
+thời tiết,sd Δlog HDD năm kề 1996–2025 (29 hiệu),0.10254964133686252,
+thời tiết,sd Δlog CDD năm kề 1996–2025,0.21334685786735194,
+thời tiết,Δlog HDD cặp a,-0.04789475095820049,
+thời tiết,Δlog CDD cặp a,-0.05528260808507982,
+thời tiết,Δlog HDD cặp b,0.012397196798292412,
+thời tiết,Δlog CDD cặp b,-0.1733418544101354,
+trung vị bị chia ở S0 (2024–29),"Multifamily Housing, cặp 2015→2016: thay đổi phát thải chung %",-2.652071120544164,n=3421
+trung vị bị chia ở S0 (2024–29),"Multifamily Housing, cặp 2016→2017: thay đổi phát thải chung %",0.24384972050919274,n=3421
+độ nhạy HDD (2024–29),"Multifamily Housing: hệ số co giãn phát thải theo HDD (qua gốc, 2 cặp)",0.5383008015956126,"2 điểm, độ tin cậy rất thấp"
+độ nhạy HDD (2024–29),"Multifamily Housing: giải đúng HDD + CDD (2 phương trình, 2 ẩn)",HDD 0.533; CDD 0.024,không có bậc tự do; chỉ để thấy độ bất định
+trung vị bị chia ở S0 (2024–29),"Office, cặp 2015→2016: thay đổi phát thải chung %",-4.826311287879292,n=564
+trung vị bị chia ở S0 (2024–29),"Office, cặp 2016→2017: thay đổi phát thải chung %",-1.8123313524239681,n=564
+độ nhạy HDD (2024–29),"Office: hệ số co giãn phát thải theo HDD (qua gốc, 2 cặp)",0.8753294254571066,"2 điểm, độ tin cậy rất thấp"
+độ nhạy HDD (2024–29),"Office: giải đúng HDD + CDD (2 phương trình, 2 ẩn)",HDD 0.842; CDD 0.166,không có bậc tự do; chỉ để thấy độ bất định
+trung vị bị chia ở S0 (2024–29),"TẤT CẢ, cặp 2015→2016: thay đổi phát thải chung %",-3.0580381283262903,n=4398
+trung vị bị chia ở S0 (2024–29),"TẤT CẢ, cặp 2016→2017: thay đổi phát thải chung %",0.01246626051132349,n=4398
+độ nhạy HDD (2024–29),"TẤT CẢ: hệ số co giãn phát thải theo HDD (qua gốc, 2 cặp)",0.6083708341508156,"2 điểm, độ tin cậy rất thấp"
+độ nhạy HDD (2024–29),"TẤT CẢ: giải đúng HDD + CDD (2 phương trình, 2 ẩn)",HDD 0.600; CDD 0.042,không có bậc tự do; chỉ để thấy độ bất định
+trung vị bị chia ở S0 (2030–34),"Multifamily Housing, cặp 2015→2016: thay đổi phát thải chung %",-3.242923163088396,n=3421
+trung vị bị chia ở S0 (2030–34),"Multifamily Housing, cặp 2016→2017: thay đổi phát thải chung %",1.046194341573936,n=3421
+độ nhạy HDD (2030–34),"Multifamily Housing: hệ số co giãn phát thải theo HDD (qua gốc, 2 cặp)",0.6978097200849918,"2 điểm, độ tin cậy rất thấp"
+độ nhạy HDD (2030–34),"Multifamily Housing: giải đúng HDD + CDD (2 phương trình, 2 ẩn)",HDD 0.700; CDD -0.010,không có bậc tự do; chỉ để thấy độ bất định
+trung vị bị chia ở S0 (2030–34),"Office, cặp 2015→2016: thay đổi phát thải chung %",-5.959819792685472,n=564
+trung vị bị chia ở S0 (2030–34),"Office, cặp 2016→2017: thay đổi phát thải chung %",-1.0491050662324253,n=564
+độ nhạy HDD (2030–34),"Office: hệ số co giãn phát thải theo HDD (qua gốc, 2 cặp)",1.1490010184474868,"2 điểm, độ tin cậy rất thấp"
+độ nhạy HDD (2030–34),"Office: giải đúng HDD + CDD (2 phương trình, 2 ẩn)",HDD 1.120; CDD 0.141,không có bậc tự do; chỉ để thấy độ bất định
+trung vị bị chia ở S0 (2030–34),"TẤT CẢ, cặp 2015→2016: thay đổi phát thải chung %",-3.6951826269151056,n=4398
+trung vị bị chia ở S0 (2030–34),"TẤT CẢ, cặp 2016→2017: thay đổi phát thải chung %",0.7979817860339411,n=4398
+độ nhạy HDD (2030–34),"TẤT CẢ: hệ số co giãn phát thải theo HDD (qua gốc, 2 cặp)",0.7770314798470113,"2 điểm, độ tin cậy rất thấp"
+độ nhạy HDD (2030–34),"TẤT CẢ: giải đúng HDD + CDD (2 phương trình, 2 ẩn)",HDD 0.775; CDD 0.010,không có bậc tự do; chỉ để thấy độ bất định
+ESPM chuẩn hoá thời tiết,Multifamily Housing: trung vị log(Site EUI / WN Site EUI) 2015,-0.0017590154051795588,n=3137
+ESPM chuẩn hoá thời tiết,Multifamily Housing: trung vị log(Site EUI / WN Site EUI) 2016,-0.054476403321076894,n=3231
+ESPM chuẩn hoá thời tiết,Multifamily Housing: trung vị log(Site EUI / WN Site EUI) 2017,-0.05828816891926465,n=3214
+ESPM chuẩn hoá thời tiết,"Multifamily Housing: co giãn Site EUI theo HDD ngầm định trong ESPM (qua gốc, 2 cặp)",1.0122705213537295,"EUI năng lượng site, không phải phát thải"
+ESPM chuẩn hoá thời tiết,Office: trung vị log(Site EUI / WN Site EUI) 2015,0.01043560938105728,n=512
+ESPM chuẩn hoá thời tiết,Office: trung vị log(Site EUI / WN Site EUI) 2016,-0.026025565277497872,n=525
+ESPM chuẩn hoá thời tiết,Office: trung vị log(Site EUI / WN Site EUI) 2017,-0.02995870055085214,n=518
+ESPM chuẩn hoá thời tiết,"Office: co giãn Site EUI theo HDD ngầm định trong ESPM (qua gốc, 2 cặp)",0.6935531346357656,"EUI năng lượng site, không phải phát thải"
+ESPM chuẩn hoá thời tiết,TẤT CẢ: trung vị log(Site EUI / WN Site EUI) 2015,0.0,n=4030
+ESPM chuẩn hoá thời tiết,TẤT CẢ: trung vị log(Site EUI / WN Site EUI) 2016,-0.05074773278283908,n=4146
+ESPM chuẩn hoá thời tiết,TẤT CẢ: trung vị log(Site EUI / WN Site EUI) 2017,-0.054545931635342104,n=4114
+ESPM chuẩn hoá thời tiết,"TẤT CẢ: co giãn Site EUI theo HDD ngầm định trong ESPM (qua gốc, 2 cặp)",0.9737968971635095,"EUI năng lượng site, không phải phát thải"
+cú sốc chung đề xuất (2024–29),Multifamily Housing: sd log c = |β|·sd ΔlogHDD,0.05520255413497566,
+cú sốc chung đề xuất (2024–29),Multifamily Housing: kịch bản +1σ (% phát thải),5.675464302119804,
+cú sốc chung đề xuất (2024–29),Multifamily Housing: kịch bản +2σ (% phát thải),11.673037554685962,
+cú sốc chung đề xuất (2024–29),Multifamily Housing: p90 của c từ 29 hiệu thực (% phát thải),8.438288870747513,
+cú sốc chung đề xuất (2024–29),Office: sd log c = |β|·sd ΔlogHDD,0.08976471863222822,
+cú sốc chung đề xuất (2024–29),Office: kịch bản +1σ (% phát thải),9.39168751660635,
+cú sốc chung đề xuất (2024–29),Office: kịch bản +2σ (% phát thải),19.665412977308506,
+cú sốc chung đề xuất (2024–29),Office: p90 của c từ 29 hiệu thực (% phát thải),14.080431783710923,
+cú sốc chung đề xuất (2024–29),TẤT CẢ: sd log c = |β|·sd ΔlogHDD,0.06238821084197401,
+cú sốc chung đề xuất (2024–29),TẤT CẢ: kịch bản +1σ (% phát thải),6.437546662972138,
+cú sốc chung đề xuất (2024–29),TẤT CẢ: kịch bản +2σ (% phát thải),13.289513396323716,
+cú sốc chung đề xuất (2024–29),TẤT CẢ: p90 của c từ 29 hiệu thực (% phát thải),9.58786113464809,
+cú sốc chung đề xuất (2030–34),Multifamily Housing: sd log c = |β|·sd ΔlogHDD,0.07156013651609233,
+cú sốc chung đề xuất (2030–34),Multifamily Housing: kịch bản +1σ (% phát thải),7.418274636702815,
+cú sốc chung đề xuất (2030–34),Multifamily Housing: kịch bản +2σ (% phát thải),15.386857259261145,
+cú sốc chung đề xuất (2030–34),Multifamily Housing: p90 của c từ 29 hiệu thực (% phát thải),11.072931554175259,
+cú sốc chung đề xuất (2030–34),Office: sd log c = |β|·sd ΔlogHDD,0.11782964233747953,
+cú sốc chung đề xuất (2030–34),Office: kịch bản +1σ (% phát thải),12.505243373810494,
+cú sốc chung đề xuất (2030–34),Office: kịch bản +2σ (% phát thải),26.57429786600327,
+cú sốc chung đề xuất (2030–34),Office: p90 của c từ 29 hiệu thực (% phát thải),18.87731895684961,
+cú sốc chung đề xuất (2030–34),TẤT CẢ: sd log c = |β|·sd ΔlogHDD,0.07968429956576252,
+cú sốc chung đề xuất (2030–34),TẤT CẢ: kịch bản +1σ (% phát thải),8.294512745546756,
+cú sốc chung đề xuất (2030–34),TẤT CẢ: kịch bản +2σ (% phát thải),17.2770149079539,
+cú sốc chung đề xuất (2030–34),TẤT CẢ: p90 của c từ 29 hiệu thực (% phát thải),12.405161384976005,
